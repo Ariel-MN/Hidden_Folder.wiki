@@ -9,4 +9,6 @@ The method used to hide these folders may not be effective on other operating sy
 
 ### Documentation
 * [Backup](https://github.com/Ariel-MN/Hidden_Folder/wiki/Backup)
+* [Hide Tecniche](https://github.com/Ariel-MN/Hidden_Folder/wiki/Hide-technique)
+* [Libraries](https://github.com/Ariel-MN/Hidden_Folder/wiki/Libraries)
 * [Menu Functions](https://github.com/Ariel-MN/Hidden_Folder/wiki/Menu-Functions)
